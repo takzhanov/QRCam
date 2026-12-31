@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QRCam - сканер кодов для Mac</title>
+<meta name="description" content="Покажите камере Mac QR-код: откройте ссылку, подключитесь к Wi-Fi или скопируйте значение.">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { color-scheme: light dark; --bg: #f7f7f8; --card: #fff; --text: #16181d; --muted: #5f636d; --accent: #157f3c; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #101217; --card: #1a1d24; --text: #eef0f3; --muted: #9ba1ad; --accent: #34d466; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 -apple-system, system-ui, sans-serif; }
+  main { max-width: 940px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { text-align: center; }
+  h1 { font-size: 44px; margin: 8px 0 4px; }
+  h2 { margin-top: 48px; }
+  .lead { font-size: 21px; color: var(--muted); max-width: 620px; margin: 0 auto; }
+  .shot { display: block; width: 100%; height: auto; margin: 32px 0; border-radius: 12px; box-shadow: 0 12px 40px #0004; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+  .grid div { background: var(--card); border-radius: 12px; padding: 16px 18px; }
+  .grid b { display: block; color: var(--accent); margin-bottom: 4px; }
+  pre { background: var(--card); border-radius: 12px; padding: 16px 18px; overflow-x: auto; }
+  footer { margin-top: 48px; text-align: center; color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+  a.button { display: inline-block; background: #157f3c; color: #fff; text-decoration: none; font-weight: 600;
+             font-size: 20px; padding: 14px 34px; border-radius: 12px; }
+  .note { color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="img/icon.png" width="128" height="128" alt="">
+    <h1>QRCam</h1>
+    <p class="lead">Код напечатан на бумаге, а нужен на компьютере. Покажите его камере Mac.</p>
+    <p><a class="button" href="https://github.com/takzhanov/QRCam/releases/latest/download/QRCam.dmg">Скачать для Mac</a></p>
+    <p class="note">Бесплатно, macOS 15 или новее. <a href="#install">Перед первым запуском прочитайте, это один раз.</a></p>
+  </header>
+
+  <img class="shot" src="img/codes.png" width="980" height="648" alt="Окно QRCam: три кода в рамках с номерами и список справа">
+
+  <div class="grid">
+    <div><b>Несколько кодов сразу</b>Каждый в рамке с номером. В списке - вырезка, чтобы не перепутать.</div>
+    <div><b>Мелкий код</b>Стоп-кадр, обвести мышью - область увеличится и прочитается отдельно.</div>
+    <div><b>Wi-Fi одной кнопкой</b>Подключиться по коду гостевой сети или скопировать пароль.</div>
+    <div><b>Видно, куда ведёт ссылка</b>Имя сайта крупно. Само ничего не открывается.</div>
+    <div><b>Не только QR</b>DataMatrix, Aztec, PDF417 и обычные штрихкоды.</div>
+    <div><b>Всё остаётся на Mac</b>Ничего не отправляется, кадры и история не сохраняются.</div>
+  </div>
+
+  <img class="shot" src="img/wifi.png" width="980" height="648" alt="Окно QRCam с кодом гостевой сети Wi-Fi">
+
+  <h2 id="install">Как установить</h2>
+  <ol>
+    <li><a href="https://github.com/takzhanov/QRCam/releases/latest/download/QRCam.dmg">Скачайте</a> файл <b>QRCam.dmg</b> и откройте его двойным щелчком.</li>
+    <li>В открывшемся окне перетащите значок <b>QRCam</b> на папку <b>Applications</b>.</li>
+    <li>Откройте QRCam из папки "Программы".</li>
+  </ol>
+
+  <h2>Что будет при первом запуске</h2>
+  <p>macOS напишет, что не может проверить приложение, и не откроет его. Так она поступает со всеми программами
+  без платной подписи Apple: у QRCam её нет. Это не означает, что найден вирус, но и проверки от Apple не было -
+  решайте, доверяете ли вы источнику. Исходный код открыт.</p>
+  <ol>
+    <li>В предупреждении нажмите <b>Готово</b> (не "В Корзину").</li>
+    <li>Откройте <b>Системные настройки</b> - <b>Конфиденциальность и безопасность</b>.</li>
+    <li>Пролистайте вниз и у строки про QRCam нажмите <b>Всё равно открыть</b>. Введите пароль Mac.</li>
+    <li>Разрешите доступ к камере.</li>
+  </ol>
+  <p>Дальше приложение открывается как обычная программа.</p>
+
+  <h2>Как пользоваться</h2>
+  <p>Покажите код камере - найденное появится справа с кнопками действий. Пробел останавливает картинку,
+  а код, который не читается, можно обвести мышью. Само ничего не открывается.</p>
+
+  <footer><a href="https://github.com/takzhanov/QRCam">Исходный код</a>, лицензия GPL-3.0.<br>
+  Разработано с моделью Claude Sonnet 5.6.</footer>
+</main>
+</body>
+</html>

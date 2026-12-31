@@ -1,0 +1,23 @@
+# Секреты - не в git
+secrets/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+id_*
+!id_*.pub
+
+# мусор
+.DS_Store
+._*
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+# сборка
+.build/
+build/
